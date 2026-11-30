@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="proyecto-completo/documentacion/img/logo-villali.png" alt="Logo Distribuidora Villali" width="220" />
+<img src="proyecto-completo/villali-logo.png" alt="Logo Distribuidora Villali" width="220" />
 
 # Distribuidora Villali
 
