@@ -1,6 +1,24 @@
+<div align="center">
+
+<img src="proyecto-completo/documentacion/img/logo-villali.png" alt="Logo Distribuidora Villali" width="220" />
+
 # Distribuidora Villali
 
+</div>
+
 Proyecto académico de gestión agropecuaria con cuatro sprints, veinte historias y diez roles. La aplicación usa HTML, CSS y JavaScript en la interfaz, Python en el servidor y MongoDB Atlas en Render. DIAN y PSE son simuladores académicos, sin validez fiscal ni movimientos de dinero real.
+
+## Diseño de la plataforma
+
+<div align="center">
+
+<img src="proyecto-completo/documentacion/img/vista-pagina-villali.jpg" alt="Vista principal de Distribuidora Villali" width="840" />
+
+<br />
+
+<sub>Vista principal del portal web con líneas de nutrición animal, fichas técnicas, acceso por roles y canal directo con asesor comercial.</sub>
+
+</div>
 
 ## Las dos carpetas principales
 
